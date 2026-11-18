@@ -1,51 +1,225 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>双城手帐 · 台北台中九日</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@560;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
-  <link rel="stylesheet" href="css/style.css?v=4" />
-</head>
-<body>
-  <header class="top">
-    <a class="brand" href="#home" data-action="view" data-view="home">
-      <span class="seal">台</span>
-      <span>
-        <strong>双城手帐</strong>
-        <small>台北 · 台中 · 2026 冬</small>
-      </span>
-    </a>
-    <nav class="nav" aria-label="页面">
-      <button type="button" data-action="view" data-view="home">印象</button>
-      <button type="button" data-action="view" data-view="places">去处</button>
-      <button type="button" data-action="view" data-view="plan">日程</button>
-      <button type="button" data-action="view" data-view="map">地图</button>
-      <button type="button" data-action="view" data-view="tips">贴士</button>
-    </nav>
-  </header>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>台湾漫旅 · 台中 × 台北</title>
+    <meta
+      name="description"
+      content="台中与台北互动旅行导览：景点多图、开放时间与交通、推荐行程与日历规划器。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-nav" id="siteNav">
+      <a class="nav-brand" href="#top">台湾漫旅</a>
+      <div class="city-switch" id="citySwitch" aria-label="切换城市"></div>
+      <ul class="nav-links">
+        <li><a href="#impression">目的地</a></li>
+        <li><a href="#must">必玩</a></li>
+        <li><a href="#itinerary">行程</a></li>
+        <li><a href="#planner">日历规划</a></li>
+        <li><a href="#tips">贴士</a></li>
+      </ul>
+      <a class="nav-cta" href="#planner">开始规划</a>
+    </header>
 
-  <main>
-    <section id="view-home" class="view"></section>
-    <section id="view-places" class="view" hidden></section>
-    <section id="view-plan" class="view" hidden></section>
-    <section id="view-map" class="view map-view" hidden>
-      <div class="map-layout">
-        <div id="leaflet"></div>
-        <aside id="map-side"></aside>
+    <main id="top">
+      <section class="hero" aria-label="首页主视觉">
+        <div class="hero-media">
+          <img src="images/tp101-1.jpg" alt="" fetchpriority="high" />
+        </div>
+        <div class="hero-content">
+          <h1 class="hero-brand">台湾漫旅</h1>
+          <p class="hero-line">台中文艺海线与台北山海都会，一条可自行编排的暖冬旅程。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#planner">用日历规划行程</a>
+            <a class="btn btn-ghost" href="#must">浏览必玩景点</a>
+          </div>
+        </div>
+        <div class="scroll-hint">下滑探索</div>
+      </section>
+
+      <section id="impression">
+        <div class="container impression reveal">
+          <div class="impression-copy">
+            <span class="eyebrow">目的地印象</span>
+            <h2 id="impressionTitle">目的地印象</h2>
+            <p id="impressionBody"></p>
+            <div class="impression-stats">
+              <div class="stat">
+                <strong id="statDuration">—</strong>
+                <span>行程时长</span>
+              </div>
+              <div class="stat">
+                <strong id="statSeason">—</strong>
+                <span>最佳时间</span>
+              </div>
+              <div class="stat">
+                <strong id="statTemp">—</strong>
+                <span>舒适气温</span>
+              </div>
+            </div>
+          </div>
+          <div class="impression-visual" id="impressionSlider" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section id="must">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">必玩体验</span>
+            <h2 id="mustTitle">必玩体验</h2>
+            <p>点击景点查看多张实景照片、开放时间、门票与交通方式，方便自行规划。</p>
+          </div>
+          <div class="must-grid reveal" id="mustGrid"></div>
+        </div>
+      </section>
+
+      <section id="food">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">味蕾印象</span>
+            <h2 id="foodTitle">味蕾印象</h2>
+            <p>把味觉记忆写进旅拍相册。</p>
+          </div>
+          <div class="food-row reveal" id="foodRow"></div>
+        </div>
+      </section>
+
+      <section id="itinerary">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">推荐行程</span>
+            <h2 id="itineraryTitle">推荐行程</h2>
+            <p id="itineraryIntro"></p>
+          </div>
+          <div class="itinerary-tabs" id="dayTabs" role="tablist"></div>
+          <div id="dayPanels"></div>
+
+          <div class="section-head reveal" style="margin-top: 3rem">
+            <span class="eyebrow">住宿建议</span>
+            <h2 id="hotelTitle">住宿建议</h2>
+            <p id="hotelIntro"></p>
+          </div>
+          <div class="hotel-list reveal" id="hotelList"></div>
+        </div>
+      </section>
+
+      <section class="planner" id="planner">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">互动日历规划器</span>
+            <h2>自己挑选日期，编排每一天</h2>
+            <p id="plannerIntro"></p>
+          </div>
+          <div class="planner-layout reveal">
+            <aside class="calendar-panel">
+              <div class="calendar-header">
+                <button class="icon-btn" id="calPrev" aria-label="上个月">‹</button>
+                <h3 id="calTitle">2026年12月</h3>
+                <button class="icon-btn" id="calNext" aria-label="下个月">›</button>
+              </div>
+              <div class="calendar-grid" id="calendarGrid"></div>
+              <div class="planner-controls">
+                <label>
+                  出发日期
+                  <input type="date" id="startDate" />
+                </label>
+                <label>
+                  行程天数
+                  <select id="dayCount"></select>
+                </label>
+                <button class="btn btn-primary" id="applyDates" type="button">套用日期并载入推荐</button>
+                <button class="btn btn-outline" id="resetPlan" type="button">重置为我的空白计划</button>
+              </div>
+            </aside>
+            <div class="plan-board">
+              <div class="plan-days" id="planDays"></div>
+              <div class="planner-actions">
+                <button class="btn btn-primary" id="savePlan" type="button">保存到浏览器</button>
+                <button class="btn btn-outline" id="exportPlan" type="button">生成行程摘要</button>
+                <button class="btn btn-outline" id="printPlan" type="button">打印 / 导出</button>
+              </div>
+              <div class="plan-summary" id="planSummary" hidden></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tips">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">出行贴士</span>
+            <h2>出发前记得这几件事</h2>
+          </div>
+          <div class="tips-list reveal" id="tipsList"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p><strong>台湾漫旅</strong> · 台中文艺海线 × 台北山海都会</p>
+        <p>
+          景点照片取自 Wikimedia Commons（创用 CC 授权），开放时间与交通资讯可能随季节调整，出行前请再确认官方公告。
+        </p>
       </div>
-    </section>
-    <section id="view-tips" class="view" hidden></section>
-  </main>
+    </footer>
 
-  <div id="modal" class="modal" hidden></div>
-  <div id="toast" role="status"></div>
+    <div class="modal" id="placeModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close></div>
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" type="button" data-close aria-label="关闭">×</button>
+        <div class="gallery" id="modalGallery"></div>
+        <div class="modal-body">
+          <div class="tag" id="modalTag"></div>
+          <h2 id="modalTitle"></h2>
+          <p id="modalAbout"></p>
+          <div class="detail-grid">
+            <div class="detail-box">
+              <h3>开放时间</h3>
+              <p id="modalHours"></p>
+            </div>
+            <div class="detail-box">
+              <h3>门票 / 入场</h3>
+              <p id="modalTicket"></p>
+            </div>
+            <div class="detail-box">
+              <h3>怎么去</h3>
+              <p id="modalAccess"></p>
+            </div>
+            <div class="detail-box">
+              <h3>建议停留</h3>
+              <p id="modalStay"></p>
+            </div>
+          </div>
+          <p id="modalCredit" style="margin-top: 1rem; font-size: 0.8rem; color: var(--ink-soft)"></p>
+          <div class="modal-actions">
+            <label>
+              加入行程
+              <select id="addDaySelect"></select>
+            </label>
+            <select id="addSlotSelect">
+              <option value="morning">上午</option>
+              <option value="afternoon">下午</option>
+              <option value="evening">晚上</option>
+            </select>
+            <button class="btn btn-primary" id="addFromModal" type="button">加入我的计划</button>
+          </div>
+        </div>
+      </div>
+    </div>
 
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-  <script src="js/data.js"></script>
-  <script src="js/app.js?v=4"></script>
-</body>
+    <script src="js/city-taichung.js"></script>
+    <script src="js/city-taipei.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
 </html>

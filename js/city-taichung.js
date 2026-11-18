@@ -1,0 +1,362 @@
+/* 台中 · 城市数据包 */
+window.CITY_TAICHUNG = {
+  id: "taichung",
+  label: "台中",
+  meta: {
+    brand: "台中漫旅",
+    title: "山海与文艺城景 · 四日浪漫之旅",
+    subtitle: "为情侣量身打造的台中四天三夜慢活旅程",
+    heroLine: "山海夕阳、欧风庄园与文艺城景——为你们量身打造的四天三夜慢活旅程。",
+    heroImage: "images/places/gaomei/2.jpg",
+    heroAlt: "高美湿地金色夕阳与风车海线",
+    impressionTitle: "文艺气息与自然风光交织的浪漫城市",
+    impressionBody:
+      "台中兼具文艺气息与自然风光，是一座适合情侣漫步的浪漫城市。冬季气候干爽舒适、雨量较少，非常适合户外踏青与街头漫游。此时出游建议准备轻便保暖的外套，以应对早晚稍凉的气温。",
+    impressionImages: [
+      "images/places/gaomei/1.jpg",
+      "images/places/rainbow/1.jpg",
+      "images/places/xinshe/2.jpg",
+      "images/places/theater/2.jpg",
+    ],
+    mustTitle: "海线夕阳 · 彩绘童话 · 都会绿洲",
+    mustIds: ["gaomei", "rainbow", "maple"],
+    foodTitle: "台中街头的甜蜜与烟火",
+    itineraryTitle: "台中 · 漫游山海与文艺城景",
+    itineraryIntro:
+      "完美融合新社山林的欧风浪漫、高美湿地的海线夕阳，以及草悟道与歌剧院的摩登文艺气息，节奏从容，处处可拍。",
+    hotelTitle: "西区草悟道 / 七期都会",
+    hotelIntro: "周边文艺氛围浓厚且生活机能极佳，步行即可抵达文创商圈与绿园道。",
+    duration: "4 天",
+    bestSeason: "10–12 月",
+    temp: "18–23°C",
+    defaultStart: "2026-12-19",
+    days: 4,
+  },
+
+  foods: [
+    {
+      id: "bubble-tea",
+      name: "珍珠奶茶",
+      desc: "源自台中的经典手摇饮，香浓奶香与 Q 弹珍珠是街头漫步的绝佳良伴。建议在一中街或逢甲夜市随走随喝，感受在地节奏。",
+      tip: "冬季可点热饮或半糖，减少甜腻。",
+    },
+    {
+      id: "suncake",
+      name: "太阳饼",
+      desc: "层次酥脆、麦芽馅香甜不腻，是适合带给亲友的在地伴手礼。宫原眼科与各大老字号饼店皆可购得。",
+      tip: "开封后尽快食用，酥皮最香。",
+    },
+    {
+      id: "fengjia-snacks",
+      name: "逢甲夜市小吃",
+      desc: "热闹夜市汇聚创意炸物与碳烤美食，大肠包小肠、章鱼小丸子、炙烧牛排都适合两人分享。",
+      tip: "晚餐后前往，避开最塞的周末高峰时段。",
+    },
+  ],
+
+  hotels: [
+    {
+      name: "台中大毅老爷行旅",
+      area: "西区草悟道一带",
+      price: "约 HK$1,141 起",
+      note: "文艺氛围浓厚，步行可达绿园道与文创商圈。",
+    },
+    {
+      name: "台中绿宿行旅",
+      area: "西区草悟道一带",
+      price: "约 HK$935 起",
+      note: "生活机能佳，适合慢活散步型行程。",
+    },
+    {
+      name: "台中林酒店",
+      area: "七期都会区",
+      price: "约 HK$1,728 起",
+      note: "靠近歌剧院与秋红谷，夜景散步便利。",
+    },
+  ],
+
+  tips: [
+    {
+      title: "高美湿地日落与防风",
+      body: "12 月海边海风强劲，请携带防风外套与保暖衣物。木栈道开放时间依每日潮汐调整，出发前务必核对当日潮汐表与日落时间；木栈道日落时关闭。",
+    },
+    {
+      title: "新社郊区交通",
+      body: "第 2 天前往新社古堡与薰衣草森林属山区路段，景点间距较远，建议预约包车或租车自驾，行程节奏更弹性舒适。",
+    },
+    {
+      title: "彩虹眷村周一休园",
+      body: "彩虹眷村通常周一休园。若出发日落在周一（例如 2026-12-21），请在日历规划器中把彩虹眷村改到周日或周二，或与歌剧院／科博馆对调，避免扑空。",
+    },
+    {
+      title: "拍照穿搭建议",
+      body: "行程包含彩虹眷村缤纷色系与新社古堡古典庄园风，推荐简约纯色（白、大地色或浅色系）衣着，拍照更出彩。",
+    },
+  ],
+
+  places: {
+    gaomei: {
+      id: "gaomei",
+      name: "高美湿地",
+      tag: "海线夕阳",
+      short: "漫步木栈道欣赏壮丽夕阳与海岸线，情侣拍照打卡绝佳胜地。",
+      about:
+        "高美湿地保护区位在台中清水大甲溪出海口南侧，是国家级重要湿地与候鸟栖地。秋冬候鸟密集，傍晚风车阵列与泥滩倒影交织成「天空之镜」，被誉为一生必看一次的金色落日。游客仅可进入永续利用区，须遵守木栈道与潮汐开放规定。",
+      hours:
+        "木栈道开放依潮汐推算：涨潮前后约 1.5 小时（大潮前后约 2 小时）及日落后关闭；最早约 08:00 开放，实际以现场巡守公告为准。游客中心相关设施常见时段约 09:00–18:00。",
+      ticket: "免费入园（保护区内请勿下泥滩、禁止游泳浮潜等违规活动）",
+      access:
+        "公车：台中车站搭 309；台铁清水站转 111 / 178 / 179（假日另有 688）；假日高铁台中站可搭 655。自驾：国道 1/3 转国道 4 往清水，依指示至高美游客中心停车场后步行至木栈道入口。",
+      stay: "建议 2–3 小时（含赏夕阳）",
+      images: ["images/places/gaomei/1.jpg", "images/places/gaomei/2.jpg", "images/places/gaomei/3.jpg", "images/places/gaomei/4.jpg"],
+      credit: "图片来源：Wikimedia Commons",
+    },
+    rainbow: {
+      id: "rainbow",
+      name: "彩虹眷村",
+      tag: "童趣彩绘",
+      short: "走进色彩缤纷的童话村落，捕捉充满艺术感与童趣的甜蜜合影。",
+      about:
+        "由「彩虹爷爷」黄永阜一手彩绘的旧眷村巷弄，大胆色块与童趣壁画极具视觉张力。2023 年起由台中市政府文化局管理并重新开放；园区不大，约 30–60 分钟即可逛完，适合清晨光线柔和时到访。",
+      hours: "周二至周日 09:00–17:00；周一休园（农历除夕至初三可能休园，出发前请再确认）",
+      ticket: "免费参观，无需预约",
+      access:
+        "地址：南屯区春安路 56 巷 25 号（入口在岭东南路彩虹艺术公园广场）。公车至「彩虹眷村（岭东南路）」站；高铁台中站约 10–15 分钟车程，台中车站可搭 323 等路线。",
+      stay: "建议 30–60 分钟",
+      images: ["images/places/rainbow/1.jpg", "images/places/rainbow/2.jpg", "images/places/rainbow/3.jpg", "images/places/rainbow/4.jpg"],
+      credit: "图片来源：Wikimedia Commons",
+    },
+    maple: {
+      id: "maple",
+      name: "秋红谷景观生态公园",
+      tag: "都会夜景",
+      short: "在都会中心的绿意湖畔漫步，夜幕低垂时可享受浪漫城市灯火。",
+      about:
+        "隐身七期都会中心的下凹式滞洪景观公园，湖面倒影与摩天大楼灯火交织。白天可赏绿意与水鸟，夜晚最适合情侣悠闲散步与夜景拍照。",
+      hours: "全天开放（夜间照明通常至深夜，以现场为准）",
+      ticket: "免费",
+      access:
+        "位于西屯区台湾大道三段、河南路三段一带，邻近台中国家歌剧院。可搭捷运或公车至秋红谷相关站牌，再步行进入。",
+      stay: "建议 45–90 分钟",
+      images: ["images/places/maple/1.jpg", "images/places/maple/2.jpg", "images/places/maple/3.jpg"],
+      credit: "图片来源：Wikimedia Commons",
+    },
+    miyahara: {
+      id: "miyahara",
+      name: "宫原眼科",
+      tag: "复古地标",
+      short: "日据时期红砖眼科诊所改造的复古空间，宛如魔法图书馆，特色雪糕必尝。",
+      about:
+        "由日治时期眼科诊所改建的日出集团旗舰空间，挑高书墙与红砖拱窗极适合拍照。可品尝数十种手作冰淇淋，并选购太阳饼、凤梨酥等伴手礼。二楼醉月楼沙龙另有基本消费规定。",
+      hours: "每日约 10:00–21:00（以官方门市资讯为准）",
+      ticket: "入场免费；冰淇淋与伴手礼另计；醉月楼七岁以上基本消费约 NT$500",
+      access:
+        "台中市中区中山路 20 号。台中火车站步行约 5–6 分钟，出站沿台湾大道方向至绿川东街一带即达。",
+      stay: "建议 40–70 分钟",
+      images: ["images/places/miyahara/1.jpg", "images/places/miyahara/2.jpg", "images/places/miyahara/3.jpg", "images/places/miyahara/4.jpg"],
+      credit: "图片来源：Wikimedia Commons",
+    },
+    greenway: {
+      id: "greenway",
+      name: "草悟道",
+      tag: "绿荫漫步",
+      short: "沿着市中心绵延的绿荫步道悠闲散步，感受台中特有的舒缓慢活步调。",
+      about:
+        "贯穿西区的都市绿廊，串联勤美绿园道、市民广场与文创街区。适合慢走、骑乘 YouBike，周末常有市集与街头表演，是情侣城市散步的核心动线。",
+      hours: "步道全天开放；周边商店多约 11:00 后陆续营业",
+      ticket: "免费",
+      access: "西区公益路、美村路一带。可搭公车至公益东兴路口等站，或骑 YouBike 串连审计新村与台湾美术馆。",
+      stay: "建议 1–2 小时（含逛街咖啡）",
+      images: ["images/places/greenway/1.jpg", "images/places/greenway/2.jpg", "images/places/greenway/3.jpg"],
+      credit: "图片来源：Wikimedia Commons",
+    },
+    audit: {
+      id: "audit",
+      name: "审计新村",
+      tag: "文创聚落",
+      short: "老宿舍群活化改造的文创聚落，手作小店、市集与咖啡馆交织复古胶卷氛围。",
+      about:
+        "由旧省政府宿舍改建的文创巷弄，鹅黄色老建筑与绿意交织，聚集手作选物、插画店与风格咖啡。适合慢慢挖宝、拍复古合影，假日人潮较多建议上午造访。",
+      hours: "园区开放参观；店家多约 11:00–19:00，各店不一",
+      ticket: "免费参观",
+      access: "西区民生路 368 巷一带，与草悟道步行可串。公车至美村路相关站牌后步行约 5 分钟。",
+      stay: "建议 1.5–2 小时（含午餐）",
+      images: ["images/places/audit/1.jpg", "images/places/audit/2.jpg", "images/places/audit/3.jpg", "images/places/audit/4.jpg"],
+      credit: "图片来源：Wikimedia Commons",
+    },
+    ntmofa: {
+      id: "ntmofa",
+      name: "台湾美术馆",
+      tag: "艺术草坪",
+      short: "漫步户外雕塑公园与林荫草坪，在浓厚艺术气息中留下文艺风格合影。",
+      about:
+        "国立台湾美术馆拥有开阔户外雕塑与草坪空间，室内常设与特展轮替。适合与草悟道、审计新村同区串联，拍文艺合影与享受绿意。",
+      hours: "展馆常见周二至周五 09:00–17:00，周末延长；周一休馆（特展另公告）",
+      ticket: "常设展多免费；特展视公告收费",
+      access: "西区五权西路一段，与草悟道相邻，步行或短程公车可达。",
+      stay: "建议 1–2 小时",
+      images: ["images/places/ntmofa/1.jpg", "images/places/ntmofa/2.jpg", "images/places/ntmofa/3.jpg", "images/places/ntmofa/4.jpg"],
+      credit: "图片来源：Wikimedia Commons（绿园道周边氛围）",
+    },
+    yizhong: {
+      id: "yizhong",
+      name: "一中街",
+      tag: "青春商圈",
+      short: "充满年轻活力的热闹商圈，热热狗、炸鸡排与手摇饮，感受在地夜市氛围。",
+      about:
+        "紧邻台中一中的青春商圈，消费族群年轻、选择丰富，适合晚餐与宵夜。相较逢甲更市区、步行串宫原眼科也方便。",
+      hours: "商店午后起较热闹，摊贩傍晚后最齐全，约至 22:00–23:00",
+      ticket: "免费逛街，餐点另计",
+      access: "北区一中街。可由宫原眼科步行约 15–20 分钟，或搭短程公车。",
+      stay: "建议 1.5–2 小时",
+      images: ["images/places/yizhong/1.jpg", "images/places/yizhong/2.jpg", "images/places/yizhong/3.jpg", "images/places/yizhong/4.jpg"],
+      credit: "图片来源：Wikimedia Commons（夜市氛围参考）",
+    },
+    xinshe: {
+      id: "xinshe",
+      name: "新社庄园休闲农场",
+      tag: "欧风古堡",
+      short: "依山傍水的中古世纪欧洲古堡庄园，石砌拱桥与钟楼随手一拍都浪漫。",
+      about:
+        "新社山区著名欧风庄园（新社古堡花园），石桥、钟楼与湖畔景致充满异国情调，是情侣婚纱与旅拍热门点。山区温差较大，请备薄外套。",
+      hours: "通常约 09:00–17:00 / 18:00（季节与活动日可能调整，请查官网）",
+      ticket: "需购票入园（票价以现场/官网为准）",
+      access: "新社区协成里一带。建议自驾或包车；由市区前往约 40–60 分钟，山区路段弯道较多。",
+      stay: "建议 2–3 小时",
+      images: ["images/places/xinshe/1.jpg", "images/places/xinshe/2.jpg", "images/places/xinshe/3.jpg", "images/places/xinshe/4.jpg"],
+      credit: "图片来源：Wikimedia Commons",
+    },
+    lavender: {
+      id: "lavender",
+      name: "薰衣草森林（台中新社）",
+      tag: "山林花田",
+      short: "群山环抱的紫色山丘与森林小径，旋转木马与芬多精交织浪漫花田。",
+      about:
+        "新社山区森林系景点，结合花田、森林步道与梦幻装置（如旋转木马）。花季与氛围随季节变化，冬季仍适合山林散步与拍照，节奏宜慢。",
+      hours: "常见约 09:00–18:00（以园区公告为准）",
+      ticket: "需购票（含园区体验项目另计）",
+      access: "与新社庄园同属新社山区，建议同一天以包车/自驾串联，避免折返耗时。",
+      stay: "建议 2–3 小时",
+      images: ["images/places/lavender/1.jpg", "images/places/lavender/2.jpg", "images/places/lavender/3.jpg"],
+      credit: "图片来源：Wikimedia Commons",
+    },
+    dakeng: {
+      id: "dakeng",
+      name: "大坑风景区",
+      tag: "山城栈道",
+      short: "打卡特色木栈道与景观桥，感受山城秀丽自然风光。",
+      about:
+        "台中知名健行与观景区，多条登山步道与吊桥景观。适合下午短暂停留赏山景；若体力有限可选较短步道，注意防滑鞋与补水。",
+      hours: "步道多全天可进入；游客服务设施时段另公告",
+      ticket: "步道免费（部分设施另计）",
+      access: "北屯大坑。可由新社回程顺路停留，自驾最方便；大众运输需转乘市区公车。",
+      stay: "建议 1–2 小时",
+      images: ["images/places/dakeng/1.jpg", "images/places/dakeng/2.jpg", "images/places/dakeng/3.jpg", "images/places/dakeng/4.jpg"],
+      credit: "图片来源：Wikimedia Commons（山林氛围）",
+    },
+    fengjia: {
+      id: "fengjia",
+      name: "逢甲夜市",
+      tag: "创意美食",
+      short: "全台最具规模与创意的观光夜市之一，经典与新潮小吃一次满足。",
+      about:
+        "西屯区超人气观光夜市，大肠包小肠、炸物、炙烧牛排与手摇饮选择极多。人潮密集，建议与同伴分食、预留排队时间，结束后可返回草悟道或七期住宿。",
+      hours: "傍晚起最热闹，约 17:00–24:00（店家不一）",
+      ticket: "免费逛街，餐点另计",
+      access: "西屯逢甲路、文华路一带。公车与出租车便利；停车位紧张，建议大众运输或下车步行。",
+      stay: "建议 1.5–2.5 小时",
+      images: ["images/places/fengjia/1.jpg", "images/places/fengjia/2.jpg", "images/places/fengjia/3.jpg", "images/places/fengjia/4.jpg"],
+      credit: "图片来源：Wikimedia Commons",
+    },
+    luce: {
+      id: "luce",
+      name: "路思义教堂",
+      tag: "建筑美学",
+      short: "贝聿铭设计的双曲面薄壳名作，在东海大学草坪前捕捉优雅建筑线条。",
+      about:
+        "东海大学校园内的国定古迹，由贝聿铭与陈其宽设计，双曲面薄壳造型纯净有力。校园绿意盎然，适合建筑摄影；请尊重校园秩序与宗教空间，勿干扰礼拜。",
+      hours: "校园白天开放参观；教堂内部开放视校园与活动安排",
+      ticket: "校园参观免费",
+      access: "西屯区台湾大道四段东海大学。可搭公车至东海大学站；与彩虹眷村、高美湿地同日时建议依动线安排交通。",
+      stay: "建议 45–90 分钟",
+      images: ["images/places/luce/1.jpg", "images/places/luce/2.jpg", "images/places/luce/3.jpg"],
+      credit: "图片来源：Wikimedia Commons",
+    },
+    theater: {
+      id: "theater",
+      name: "台中国家歌剧院",
+      tag: "现代地标",
+      short: "伊东丰雄设计的无梁柱曲墙结构，顶楼空中花园可俯瞰七期都会景致。",
+      about:
+        "日本建筑大师伊东丰雄操刀的现代表演艺术地标，曲墙光影令人惊艳。即使不看演出，也可参观公共空间与顶楼空中花园，是七期建筑美学必访点。",
+      hours: "周一休馆；其余常见约 11:30–21:00 / 22:00（周五六与假日延长，以官网为准）",
+      ticket: "公共空间参观多免费；演出与特展另售票",
+      access: "西屯区惠来路二段 101 号，邻近秋红谷。捷运/公车至歌剧院或市政府商圈站牌后步行。",
+      stay: "建议 1–1.5 小时",
+      images: ["images/places/theater/1.jpg", "images/places/theater/2.jpg", "images/places/theater/3.jpg"],
+      credit: "图片来源：Wikimedia Commons",
+    },
+    nmns: {
+      id: "nmns",
+      name: "台湾自然科学博物馆",
+      tag: "科普探索",
+      short: "巨型机械恐龙与互动科普展览，好玩有趣且富有童心探索乐趣。",
+      about:
+        "台中超人气自然科学博物馆，以生动展厅与户外空间著称，巨型机械恐龙展区尤其吸睛。适合在行程尾声以轻松探索收尾，亲子与情侣皆宜。",
+      hours: "常见约 09:00–17:00；周一休馆（国定假日除外，以官网为准）",
+      ticket: "需购票（常设/特展票种不同）",
+      access: "北区馆前路 1 号。可搭公车至科博馆站；与市区景点距离适中。",
+      stay: "建议 2–3 小时",
+      images: ["images/places/nmns/1.jpg", "images/places/nmns/2.jpg", "images/places/nmns/3.jpg"],
+      credit: "图片来源：Wikimedia Commons",
+    },
+  },
+
+  /* 推荐四日行程模板 */
+  itinerary: [
+    {
+      day: 1,
+      title: "旧城怀旧与绿园道文艺散步",
+      theme: "文青城景",
+      slots: {
+        morning: ["miyahara"],
+        afternoon: ["greenway", "audit", "ntmofa"],
+        evening: ["yizhong"],
+        stay: "建议入住西区草悟道一带",
+      },
+    },
+    {
+      day: 2,
+      title: "新社山林秘境与欧风古堡漫游",
+      theme: "山林欧风",
+      slots: {
+        morning: ["xinshe"],
+        afternoon: ["lavender", "dakeng"],
+        evening: ["fengjia"],
+        stay: "返回市区酒店休息",
+      },
+    },
+    {
+      day: 3,
+      title: "童趣彩绘与绝美海线夕阳",
+      theme: "彩绘海线",
+      slots: {
+        morning: ["rainbow"],
+        afternoon: ["luce", "gaomei"],
+        evening: ["maple"],
+        stay: "返回酒店休息",
+      },
+    },
+    {
+      day: 4,
+      title: "现代建筑美学与趣味探索",
+      theme: "建筑科普",
+      slots: {
+        morning: ["theater"],
+        afternoon: ["nmns"],
+        evening: [],
+        stay: "整理回忆，踏上归途",
+      },
+    },
+  ],
+};
