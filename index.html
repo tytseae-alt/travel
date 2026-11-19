@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>双城手帐 · 台北台中九日</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@560;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <link rel="stylesheet" href="css/style.css?v=4" />
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#home" data-action="view" data-view="home">
+      <span class="seal">台</span>
+      <span>
+        <strong>双城手帐</strong>
+        <small>台北 · 台中 · 2026 冬</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="页面">
+      <button type="button" data-action="view" data-view="home">印象</button>
+      <button type="button" data-action="view" data-view="places">去处</button>
+      <button type="button" data-action="view" data-view="plan">日程</button>
+      <button type="button" data-action="view" data-view="map">地图</button>
+      <button type="button" data-action="view" data-view="tips">贴士</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="view-home" class="view"></section>
+    <section id="view-places" class="view" hidden></section>
+    <section id="view-plan" class="view" hidden></section>
+    <section id="view-map" class="view map-view" hidden>
+      <div class="map-layout">
+        <div id="leaflet"></div>
+        <aside id="map-side"></aside>
+      </div>
+    </section>
+    <section id="view-tips" class="view" hidden></section>
+  </main>
+
+  <div id="modal" class="modal" hidden></div>
+  <div id="toast" role="status"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js?v=4"></script>
+</body>
+</html>
