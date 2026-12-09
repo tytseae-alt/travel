@@ -270,15 +270,21 @@
     $("#hotelIntro").textContent = m.hotelIntro;
     const hotels = city().hotels;
     $("#hotelList").className = `hotel-list hotel-cols-${Math.min(hotels.length, 5)}`;
+    const hotelPlaceIds = {
+      "叶绿宿・茶觉旅（台中车站馆）": "greenhotel",
+      "约克设计旅店": "yorkhotel",
+    };
     $("#hotelList").innerHTML = hotels
-      .map(
-        (h) => `
-      <article class="hotel">
+      .map((h) => {
+        const pid = hotelPlaceIds[h.name];
+        const openAttr = pid ? ` data-place="${pid}" role="button" tabindex="0"` : "";
+        return `
+      <article class="hotel${pid ? " hotel-booked" : ""}"${openAttr}>
         <h3>${h.name}</h3>
         <div class="price">${h.price}</div>
         <p>${h.area} · ${h.note}</p>
-      </article>`
-      )
+      </article>`;
+      })
       .join("");
   }
 
@@ -363,7 +369,11 @@
               </div>`;
           })
           .join("")}
-        <div class="day-stay">🏨 ${day.slots.stay || ""}</div>`;
+        <div class="day-stay">🏨 ${
+          day.slots.hotel
+            ? `<button type="button" class="hotel-link" data-place="${day.slots.hotel}">${day.slots.stay || placeById(day.slots.hotel)?.name || ""}</button>`
+            : day.slots.stay || ""
+        }</div>`;
       panels.appendChild(panel);
     });
 

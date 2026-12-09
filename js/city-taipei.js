@@ -24,8 +24,8 @@ window.CITY_TAIPEI = {
     itineraryTitle: "台北 · 山海奇景与都会光影",
     itineraryIntro:
       "六天五晚兼顾野柳奇岩、九份星火与阳明山自然壮景，慢品在地老街与夜市百味，收穫绝美拍照机位与暖冬慢活体验。",
-    hotelTitle: "中正区 / 信义区枢纽",
-    hotelIntro: "建议入住交通枢纽发达的中正区或信义区周边，捷运密集且餐饮购物便利。",
+    hotelTitle: "已预订 · 台北车站商圈",
+    hotelIntro: "12/22 入住～12/27 退房：约克设计旅店，中正区南阳街 13 号 4 楼。步行约 3–5 分钟至台北车站，转乘高铁／捷运与西门町都很方便。",
     duration: "6 天",
     bestSeason: "10–12 月",
     temp: "16–21°C",
@@ -62,34 +62,10 @@ window.CITY_TAIPEI = {
 
   hotels: [
     {
-      name: "台北时代寓所 · 希尔顿启缤精选酒店",
-      area: "中正 / 车站商圈",
-      price: "约 HK$1,985 起",
-      note: "交通便利，适合首日抵达与捷运串游。",
-    },
-    {
-      name: "台北喜来登大饭店",
-      area: "中正区",
-      price: "约 HK$2,024 起",
-      note: "经典商务酒店，餐饮与接驳选择多。",
-    },
-    {
-      name: "格拉斯丽台北饭店",
-      area: "市中心",
-      price: "约 HK$1,494 起",
-      note: "性价比较高，适合步行逛街区。",
-    },
-    {
-      name: "台北君悦酒店",
-      area: "信义区",
-      price: "约 HK$2,681 起",
-      note: "邻近台北101与信义商圈夜景。",
-    },
-    {
-      name: "台北 W 饭店",
-      area: "信义区",
-      price: "约 HK$3,299 起",
-      note: "设计感强，适合情侣夜景与购物行程。",
+      name: "约克设计旅店",
+      area: "中正区南阳街 13 号 4 楼",
+      price: "已预订",
+      note: "12/22 入住～12/27 退房。近台北车站与西门町，适合高铁转场后入住与每日捷运出发。",
     },
   ],
 
@@ -113,6 +89,20 @@ window.CITY_TAIPEI = {
   ],
 
   places: {
+    yorkhotel: {
+      id: "yorkhotel",
+      name: "约克设计旅店",
+      tag: "已订住宿",
+      short: "南阳街 13 号 4 楼，12/22 入住～12/27 退房；近台北车站与西门町。",
+      about:
+        "约克设计旅店位于台北车站商圈，地址为台北市中正区南阳街 13 号 4 楼。步行约 3–5 分钟可达台北车站（高铁／台铁／捷运），往西门町亦很近，适合 12/22 自台中转入后入住，并作为每日出游基地至 12/27 退房返程。",
+      hours: "柜台服务；入住／退房时间请以订房确认单为准",
+      ticket: "已预订",
+      access: "台北市中正区南阳街 13 号 4 楼。台北车站各出口步行可达；自高铁出站依南阳街方向步行约数分钟。",
+      stay: "12/22–12/27（5 晚）",
+      images: ["images/places/cks/1.jpg", "images/places/ximen/1.jpg"],
+      credit: "住宿资讯以旅馆官方为准；配图为邻近车站商圈／西门氛围",
+    },
     cks: {
       id: "cks",
       name: "国立中正纪念堂",
@@ -490,16 +480,18 @@ window.CITY_TAIPEI = {
     },
   },
 
+  /* 12/22 自台中转入～12/27 退房返程 */
   itinerary: [
     {
       day: 1,
-      title: "中正纪念堂 → 永康街 → 松山文创 → 台北101",
-      theme: "都会文创",
+      title: "自台中转入 · 中正纪念堂与台北101夜景",
+      theme: "都会夜景",
       slots: {
-        morning: ["cks"],
-        afternoon: ["yongkang", "songshan"],
+        morning: [],
+        afternoon: ["cks", "yongkang"],
         evening: ["tp101", "dintaifung"],
-        stay: "建议入住中正区或信义区周边",
+        stay: "入住约克设计旅店（南阳街 13 号 4 楼）",
+        hotel: "yorkhotel",
       },
     },
     {
@@ -510,7 +502,8 @@ window.CITY_TAIPEI = {
         morning: ["yehliu"],
         afternoon: ["shifenfall", "shifen"],
         evening: ["jiufen"],
-        stay: "结束九份后乘车返回市区酒店",
+        stay: "结束九份后返回约克设计旅店",
+        hotel: "yorkhotel",
       },
     },
     {
@@ -521,7 +514,8 @@ window.CITY_TAIPEI = {
         morning: ["npm"],
         afternoon: ["shilinres", "thermal", "springs"],
         evening: ["shilin"],
-        stay: "结束夜市后返回市区酒店",
+        stay: "结束夜市后返回约克设计旅店",
+        hotel: "yorkhotel",
       },
     },
     {
@@ -532,7 +526,8 @@ window.CITY_TAIPEI = {
         morning: ["yangming"],
         afternoon: ["tamsui", "wharf"],
         evening: ["raohe"],
-        stay: "返回市区酒店休息",
+        stay: "返回约克设计旅店休息",
+        hotel: "yorkhotel",
       },
     },
     {
@@ -543,18 +538,20 @@ window.CITY_TAIPEI = {
         morning: ["longshan", "bopiliao"],
         afternoon: ["dihua", "luroufan_shop"],
         evening: ["ximen", "azong", "tiantianli"],
-        stay: "漫步西门町后返回酒店",
+        stay: "西门町步行即可回约克设计旅店",
+        hotel: "yorkhotel",
       },
     },
     {
       day: 6,
-      title: "猫空缆车 → 茶园品茗 → 象山步道",
-      theme: "茶山天际",
+      title: "猫空缆车 · 象山轻走 · 退房返程",
+      theme: "茶山收尾",
       slots: {
         morning: ["maokong"],
         afternoon: ["elephant"],
         evening: [],
-        stay: "结束 6 日旅程，收拾行囊准备返程",
+        stay: "退房约克设计旅店，整理行李返程（行程勿排太满）",
+        hotel: "yorkhotel",
       },
     },
   ],
